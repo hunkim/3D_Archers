@@ -1,0 +1,11 @@
+.DS_Store
+*.swp
+*.swn
+*.exo
+*.aiff
+*.pdf
+*.pptx
+*.mp4
+*.jpg
+node_modules/
+.env*
